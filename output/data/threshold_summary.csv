@@ -1,0 +1,5 @@
+training_size,target_reliable_threshold,target_possible_threshold,overall_mean_reliable_threshold,overall_min_reliable_threshold,overall_max_reliable_threshold,exact_fixed_points,overall_zero_noise_mean_success
+5,44,48,44.40,44,45,5,1.00
+10,44,48,43.70,43,45,10,1.00
+15,42,46,42.20,41,43,15,1.00
+20,40,45,40.65,39,43,20,1.00
