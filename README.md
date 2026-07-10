@@ -7,6 +7,9 @@ Dieses Repository enthält die praktische und schriftliche Bearbeitung von Aufga
 - `src/hopfield_experiment.py`: Datensatzaufbau, Netztraining, Störungsexperimente, Auswertung und Diagrammerzeugung
 - `src/report_builder.py`: automatische Erstellung des Abgabeberichts als DOCX und PDF
 - `run_all.py`: startet die komplette Pipeline
+- `Aufgabensammlung Neuronale Netze.pdf`: Aufgabenblatt mit der ursprünglichen Aufgabenstellung
+- `Script_NeuronaleNetze_unlocked.pdf`: Vorlesungsskript als lokale Referenz
+- `The+Shallow+and+the+Deep.pdf`: begleitende Literatur, die im Bericht aufgegriffen wird
 - `output/data/`: erzeugte Messdaten und Zusammenfassungen
 - `output/figures/`: erzeugte Abbildungen
 - `output/report/`: aktueller Abgabebericht
@@ -31,5 +34,5 @@ Danach werden alle Ergebnisdateien unter `output/` neu erzeugt.
 ## Hinweise für die Zusammenarbeit
 
 - Der aktuelle Arbeitsstand ist bereits im Ordner `output/report/` als Bericht abgelegt.
+- Die verwendeten PDF-Quellen liegen ebenfalls im Repository, damit der aktuelle Literaturbezug und der Bearbeitungsstand direkt geprüft werden können.
 - Änderungen am Experiment sollten über `python run_all.py` neu berechnet werden, damit Code, Daten und Bericht zusammenpassen.
-- Die lokalen Vorlesungs- und Literatur-PDFs sind nicht Teil des öffentlichen Repositories und müssen bei Bedarf separat bereitgestellt werden.
