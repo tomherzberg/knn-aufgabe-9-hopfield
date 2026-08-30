@@ -1,7 +1,8 @@
 {
   "report": {
     "docx": "output\\report\\Abgabe_Aufgabe_9_Hopfield.docx",
-    "pdf": "output\\report\\Abgabe_Aufgabe_9_Hopfield.pdf"
+    "pdf": "output\\report\\Abgabe_Aufgabe_9_Hopfield.pdf",
+    "root_pdf": "Abgabe_Aufgabe_9_Hopfield.pdf"
   },
   "results_json": "output/data/results.json",
   "figures_dir": "output/figures"

@@ -16,6 +16,14 @@ Die Pipeline erzeugt:
 - `output/data/threshold_summary.csv` – kompakte Ergebnistabelle
 - `output/figures/` – Datensatz, Erfolgsdiagramm und Beispielrekonstruktionen
 - `output/report/` – automatisch erzeugter DOCX- und PDF-Bericht
+- `Abgabe_Aufgabe_9_Hopfield.pdf` – PDF-Fassung der Facharbeit im Projektstammverzeichnis
+
+Die Facharbeit ist an die verlinkte Ausarbeitungsrichtlinie der Fakultät für Elektrotechnik und
+Informationstechnik angelehnt: A4, 2,5 cm Seitenränder (unten 2,0 cm), 1,5-zeiliger Blocksatz,
+Times New Roman im Fließtext, Arial für Überschriften, dezimale Gliederung sowie getrennte Verzeichnisse
+für Abbildungen und Tabellen. Die Vorlage wurde als Facharbeit angepasst; Bachelor-/Master-spezifische
+Bestandteile wie eidesstattliche Erklärung, englisches Abstract und Thesenanhang sind nicht enthalten.
+Die PDF wird bei jedem Lauf neu erzeugt.
 
 ## Festlegungen
 

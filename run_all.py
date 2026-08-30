@@ -34,6 +34,7 @@ def main() -> None:
     print(f"DOCX: {report_paths['docx']}")
     if report_paths["pdf"]:
         print(f"PDF: {report_paths['pdf']}")
+        print(f"PDF (Projektstamm): {report_paths['root_pdf']}")
     else:
         print("PDF: keine Konvertierung moeglich")
 

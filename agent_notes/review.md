@@ -138,3 +138,24 @@ Die robuste Schwelle ist hier definiert als letzte zusammenhängende Stufe mit m
 2. Prüfen, ob der Professor statt synthetischer Zufallsmuster feste/visuell erkennbare Muster erwartet. Die Aufgabenstellung verlangt Binärbilder, nicht ausdrücklich Markenlogos; das H ist daher vertretbar und transparenter.
 3. Falls der Kurs eine bestimmte Definition von "bis zu welchem Grad" oder eine bestimmte Update-Reihenfolge verlangt, diese Vorgabe gegen den Bericht abgleichen. Die aktuelle Wahl ist quellennahe sequentielle Dynamik und wird offen dokumentiert.
 4. PDF einmal lokal öffnen und ggf. Namen/Datum nach dem Eintragen erneut rendern; Zahlen und Grafiken müssen danach nicht neu berechnet werden.
+
+## Facharbeitsfassung und Layoutrevision (2026-08-30)
+
+- Als Stilreferenz wurde die zuletzt bearbeitete `Digitalhandwerk_Hausarbeit_Arbeitsfassung_Liz_Tom.docx` aus Google Drive verwendet. Übernommen wurden vor allem der fließende, beobachtende Facharbeitsstil, die nummerierte Gliederung und die zurückhaltende Darstellung; der Inhalt der Hopfield-Ausarbeitung wurde nur sprachlich und formal umgestellt.
+- Die aktuelle OVGU-CD-Seite der Fakultät für Elektrotechnik und Informationstechnik wurde geprüft. Da dort keine aktuelle Word-Vorlage für diese Facharbeit angeboten wird, wurde ein Word-Satz rekonstruiert: Lucida Sans für Office, Fakultätsgrün `#95C12D` nur als Akzent, schmaler Fakultätskopf und keine nachgebaute Logo-Grafik.
+- Der Bericht enthält jetzt eine Titelseite sowie die Kapitel Einleitung, Grundlagen und Vorgehen, Durchführung, Ergebnisse, Einordnung und Grenzen, Fazit und Reproduzierbarkeit und Quellen. Die agentischen Elemente „Kurzfazit“, „Vereinfachtes Vorgehen“ und Tabellen-Callouts wurden entfernt.
+- `run_all.py` kopiert die erzeugte PDF zusätzlich nach `Abgabe_Aufgabe_9_Hopfield.pdf` in den Projektstamm. Die Root-PDF und `output/report/Abgabe_Aufgabe_9_Hopfield.pdf` sind bytegleich (SHA-256 `0EA558D77E06155A2E172EC80ED26A29057746C37C9ED5F8CC7A0C7D474F36B7`).
+- Die finale DOCX-Fassung wurde mit LibreOffice gerendert und alle sechs Seiten wurden visuell geprüft. Es gibt keine leeren Zwischenblätter oder abgeschnittenen Abbildungen. Die Zahlen in `output/data/threshold_summary.csv` bleiben unverändert: robuste Schwellen 45/44/40/39 %, mögliche Schwellen 49/46/44/43 %, Trefferquote bei 20 % jeweils 100 % und bei 40 % 100/95/70/45 %.
+- Vor der Abgabe bleiben nur die bekannten personenbezogenen Platzhalter (`Name 1 | Name 2 | Name 3`, Datum) zu ersetzen und die konkrete Kursvorgabe des Professors zur Definition der Störungsschwelle bzw. Update-Reihenfolge noch einmal gegenzulesen.
+
+## Richtlinienfassung nach der verlinkten OVGU-Ausarbeitungsrichtlinie (2026-08-30)
+
+- Die vom Nutzer verlinkte Richtlinie wurde lokal geladen und inhaltlich sowie anhand gerenderter Seiten geprüft.
+- Die Gestaltung wurde für eine Facharbeit rekonstruiert, nicht als Bachelor- oder Masterarbeit ausgegeben: Titelblatt mit Fakultätsbezeichnung und grünem OVGU-Logo, deutsches Kurzreferat, Inhalts-, Abbildungs- und Tabellenverzeichnis, Haupttext und Literaturverzeichnis.
+- Nicht übernommen wurden Bachelor-/Master-spezifische Bestandteile wie englisches Abstract, Originalaufgabe als eigener Bestandteil, eidesstattliche Erklärung und Thesenanhang. Dadurch bleibt die Arbeit inhaltlich eine Facharbeit.
+- Umgesetzt sind A4, 2,5 cm Rand oben/links/rechts, 2,0 cm unten, 1,5-zeiliger Blocksatz, Times New Roman im Fließtext, Arial in Überschriften, dezimale Nummerierung, nummerierte Gleichung, nummerierte Tabellen und Abbildungen sowie numerische Quellenverweise in eckigen Klammern.
+- Das Kurzreferat verwendet römische Seitenzählung; die arabische Seitenzählung beginnt – wie in der Richtlinie beschrieben – mit dem Inhaltsverzeichnis. Die fertige PDF umfasst 12 physische Seiten, davon 10 arabisch gezählte Textseiten sowie Titelblatt und Kurzreferat.
+- Das offizielle grüne OVGU-Logo wurde aus der bereitgestellten Richtlinien-PDF übernommen und als `assets/ovgu_logo_fakultaetsfarbe.png` abgelegt.
+- Die fachlichen Daten wurden durch die Formatumstellung nicht verändert. Die aktuelle Ergebnistabelle bleibt: robuste Schwellen 45/44/40/39 %, mögliche Schwellen 49/46/44/43 %, Trefferquote bei 20 % jeweils 100 % und bei 40 % 100/95/70/45 %.
+- Die PDF und die DOCX wurden nach der letzten Änderung mit LibreOffice gerendert; alle 12 PDF-Seiten wurden visuell geprüft. Es wurden keine abgeschnittenen oder unlesbaren Inhalte festgestellt.
+- Vor Abgabe sind weiterhin ausschließlich die personenbezogenen Platzhalter `Name 1 | Name 2 | Name 3` und das Datum zu ersetzen. Danach sollte die PDF noch einmal kurz geöffnet bzw. gerendert werden.
