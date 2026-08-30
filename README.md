@@ -1,38 +1,31 @@
-# Aufgabe 9 - Hopfield-Netz
+# Aufgabe 9 – Hopfield-Netz
 
-Dieses Repository enthält die praktische und schriftliche Bearbeitung von Aufgabe 9 zur Rekonstruktion gestörter 20x20-Binärmuster mit einem Hopfield-Netz.
+Dieses Repository enthält eine bewusst schlanke Bearbeitung der Aufgabe 9: Ein Hopfield-Netz rekonstruiert ein gestörtes 20×20-Binärbild. Untersucht wird, wie sich die Rekonstruktion verändert, wenn 5, 10, 15 oder 20 Muster gespeichert werden.
 
-## Inhalt
+## Ausführen
 
-- `src/hopfield_experiment.py`: Datensatzaufbau, Netztraining, Störungsexperimente, Auswertung und Diagrammerzeugung
-- `src/report_builder.py`: automatische Erstellung des Abgabeberichts als DOCX und PDF
-- `run_all.py`: startet die komplette Pipeline
-- `Aufgabensammlung Neuronale Netze.pdf`: Aufgabenblatt mit der ursprünglichen Aufgabenstellung
-- `Script_NeuronaleNetze_unlocked.pdf`: Vorlesungsskript als lokale Referenz
-- `The+Shallow+and+the+Deep.pdf`: begleitende Literatur, die im Bericht aufgegriffen wird
-- `output/data/`: erzeugte Messdaten und Zusammenfassungen
-- `output/figures/`: erzeugte Abbildungen
-- `output/report/`: aktueller Abgabebericht
+```text
+python -m pip install -r requirements.txt
+python run_all.py
+```
 
-## Reproduzierbarkeit
+Die Pipeline erzeugt:
 
-1. `python -m pip install -r requirements.txt`
-2. `python run_all.py`
+- `output/data/results.json` – vollständige Messdaten und Metadaten
+- `output/data/target_success_rates.csv` – Trefferquote des Zielmusters je Störstufe
+- `output/data/threshold_summary.csv` – kompakte Ergebnistabelle
+- `output/figures/` – Datensatz, Erfolgsdiagramm und Beispielrekonstruktionen
+- `output/report/` – automatisch erzeugter DOCX- und PDF-Bericht
 
-Danach werden alle Ergebnisdateien unter `output/` neu erzeugt.
+## Festlegungen
 
-## Wichtige Parameter
+- 20 Muster mit 20×20 Pixeln, bipolar als −1/+1 codiert
+- P01 ist ein selbst gezeichnetes, exakt balanciertes H als markantes Zielmuster
+- die übrigen 19 Muster sind reproduzierbare, balancierte Zufallsmuster
+- Hebb-Regel `W = (1/P) · XᵀX`, anschließend `wᵢᵢ = 0`
+- deterministische sequentielle Updates bis zum Fixpunkt, höchstens 100 Sweeps
+- Störung von 0 % bis 50 % in 1-%-Schritten; 4 invertierte Pixel entsprechen 1 %
+- 20 Störversuche je Störstufe und Netzgröße
+- Zufallsseed `42`
 
-- Seed: `42`
-- Mustergröße: `20x20`
-- Trainingsgrößen: `5`, `10`, `15`, `20`
-- Störraster: `0 %` bis `50 %` in `1-%`-Schritten
-- Versuche pro Störstufe: `25`
-- Balancetoleranz für neue Muster: `2 %`
-- maximale normierte Korrelation zwischen akzeptierten Mustern: `0.16`
-
-## Hinweise für die Zusammenarbeit
-
-- Der aktuelle Arbeitsstand ist bereits im Ordner `output/report/` als Bericht abgelegt.
-- Die verwendeten PDF-Quellen liegen ebenfalls im Repository, damit der aktuelle Literaturbezug und der Bearbeitungsstand direkt geprüft werden können.
-- Änderungen am Experiment sollten über `python run_all.py` neu berechnet werden, damit Code, Daten und Bericht zusammenpassen.
+Die zentralen Parameter stehen am Anfang von `src/hopfield_experiment.py`. Die lokale Aufgabenstellung, das Vorlesungsskript und die verwendete Literatur liegen im Arbeitsverzeichnis.
